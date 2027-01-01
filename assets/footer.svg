@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+<rect width="1200" height="150" fill="#050708"/><path d="M45 42h410M745 42h410" stroke="#273139"/><circle cx="600" cy="42" r="5" fill="#7bd4ff"/>
+<text x="600" y="84" text-anchor="middle" fill="#f4f7f8" font-family="monospace" font-size="17">SECURITY BY DESIGN // NOT BY ACCIDENT</text>
+<text x="600" y="112" text-anchor="middle" fill="#68737b" font-family="monospace" font-size="11">21DEEP21 // PUBLIC NODE</text>
+</svg>

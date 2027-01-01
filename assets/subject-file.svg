@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<rect width="1200" height="300" fill="#07090a"/><rect x="25" y="25" width="1150" height="250" fill="none" stroke="#263139"/>
+<text x="50" y="58" fill="#7bd4ff" font-family="monospace" font-size="14">SUBJECT FILE // 01</text>
+<text x="50" y="105" fill="#f4f7f8" font-family="monospace" font-size="16">ID</text><text x="210" y="105" fill="#aeb8bd" font-family="monospace" font-size="16">21DEEP21</text>
+<text x="50" y="140" fill="#f4f7f8" font-family="monospace" font-size="16">FOCUS</text><text x="210" y="140" fill="#aeb8bd" font-family="monospace" font-size="16">APPSEC / DFIR / THREAT DETECTION / ML SECURITY</text>
+<text x="50" y="175" fill="#f4f7f8" font-family="monospace" font-size="16">CURRENT</text><text x="210" y="175" fill="#7bd4ff" font-family="monospace" font-size="16">DECEPTIQ</text>
+<text x="50" y="210" fill="#f4f7f8" font-family="monospace" font-size="16">STATUS</text><text x="210" y="210" fill="#aeb8bd" font-family="monospace" font-size="16">LEARNING // BUILDING // RESEARCHING</text>
+<g transform="translate(950 150)" fill="none" stroke="#7bd4ff"><circle r="75" opacity=".3"/><circle r="45"/><circle r="7" fill="#7bd4ff"/><path d="M-100 0H100M0-100V100" opacity=".3"/><path d="M-45-45L45 45M45-45L-45 45" opacity=".5"/></g>
+<text x="1080" y="255" text-anchor="end" fill="#59656c" font-family="monospace" font-size="10">SIGNAL LOCKED</text>
+</svg>
